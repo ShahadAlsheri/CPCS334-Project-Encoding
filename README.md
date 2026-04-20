@@ -26,7 +26,7 @@ It generates random text files of different sizes, compresses them, and measures
 - Compare Huffman and Fixed-Length encoding results
 
 ## Files
-- `CPCS324_Part2.java` – Main program implementing random text generation, Huffman and Fixed-Length encoding, decoding, and performance measurement  
+- `Part2.java` – Main program implementing random text generation, Huffman and Fixed-Length encoding, decoding, and performance measurement  
 - Helper classes:
   - `Node` – Represents a node in the Huffman tree  
   - `PerformanceRecord` – Stores encoding/decoding performance metrics
