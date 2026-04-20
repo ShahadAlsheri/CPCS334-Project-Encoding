@@ -1,5 +1,3 @@
-package cpcs324_part2;
-
 import java.io.*;
 import java.util.*;
 //=====================================================================
@@ -43,7 +41,7 @@ class PerformanceRecord {
 }
 //=====================================================================
 
-public class CPCS324_Part2 {
+public class Part2 {
 static List<PerformanceRecord> allResults = new ArrayList<>();// list for all performance mesurmants
 // For comparing the nodes
     static class ImplementComparator implements Comparator<Node> {
